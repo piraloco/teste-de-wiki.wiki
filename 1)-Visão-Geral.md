@@ -3,6 +3,7 @@
 
 ***
 Descrição bla bla bla
+Ideia por fulano de tal
 
 ## Novos features:
 
